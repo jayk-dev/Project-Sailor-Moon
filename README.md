@@ -40,7 +40,7 @@ The project combines creativity, pop culture, and programming in a themed web ex
 Project-Sailor-Moon/
 │
 ├── index.html
-├── assets/
+├── src/
 │
 └── README.md
 ```
