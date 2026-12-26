@@ -44,6 +44,11 @@ Project-Sailor-Moon/
 │
 └── README.md
 ```
+## Screenshots
+
+### Desktop
+![Sailor Moon - Desktop](/desktop.png)
+
 
 ## 💻 How to Run Locally
 
