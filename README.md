@@ -48,7 +48,7 @@ Project-Sailor-Moon/
 
 ### Desktop
 ![Sailor Moon - Desktop](/desktop.jpg)
-/desktop-2.jpg
+(/desktop-2.jpg)
 
 
 ## 💻 How to Run Locally
